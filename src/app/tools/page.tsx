@@ -58,7 +58,7 @@ export default function ToolsPage() {
             <p className="text-sm text-muted-foreground/60">
               有想用的小工具？欢迎
               <a
-                href="mailto:hi@shenhai.dev"
+                href="mailto:hi@baiyongqiang.com"
                 className="mx-1 text-muted-foreground underline underline-offset-4 transition hover:text-foreground"
               >
                 邮件告诉我

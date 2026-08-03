@@ -6,7 +6,7 @@ import { Navbar } from '@/components/navbar';
 import { Footer } from '@/components/footer';
 import { Mail, Copy, Check, MessageCircle } from 'lucide-react';
 
-const email = 'hi@shenhai.dev';
+const email = 'hi@baiyongqiang.com';
 
 export default function AboutPage() {
   const [copied, setCopied] = useState(false);
